@@ -1,0 +1,12 @@
+build/output/
+*.iso
+*.img
+
+*.gguf
+*.bin
+models/
+
+.DS_Store
+*.log
+chroot/
+
